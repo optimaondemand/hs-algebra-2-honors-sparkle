@@ -340,6 +340,30 @@ footer.foot .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:
 .task{border-left:3px solid var(--blue);padding:2px 0 2px 14px;margin:12px 0}
 .task h4{margin:0 0 4px;font:700 14px/1.3 var(--ui);color:var(--blue);letter-spacing:.02em}
 </style>
+<style>
+/* ---------- whole-lesson read-aloud (#optima-read-aloud): one slim bar under the lesson title (port of the ELA kit E bar, 2026-12-03) ---------- */
+.ra-top{display:flex;align-items:center;flex-wrap:wrap;gap:8px 14px;margin:10px 0 14px;padding:8px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+#optima-read-aloud{display:flex;align-items:center;flex-wrap:wrap;gap:8px 10px;flex:1 1 auto;min-width:0}
+.ra-k{font:600 11.5px/1.3 var(--ui);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-right:2px}
+.ra-b{display:inline-flex;align-items:center;gap:7px;min-height:34px;border:1px solid var(--line2);background:#fff;color:var(--ink);border-radius:999px;padding:7px 15px;font:600 13.5px/1 var(--ui);cursor:pointer;transition:border-color .15s,background .15s}
+.ra-b:hover:not(:disabled){border-color:var(--ink)}
+.ra-b:disabled{opacity:.45;cursor:default}
+.ra-b .ra-i{font-size:11px;line-height:1}
+#ora-play{background:var(--blue);border-color:var(--blue);color:#fff;min-width:104px;justify-content:center}
+#ora-play:hover:not(:disabled){background:var(--ink);border-color:var(--ink)}
+.ra-speed{display:inline-flex;align-items:center;gap:6px;font:600 12.5px/1 var(--ui);color:var(--muted)}
+#ora-rate{font:500 13.5px/1.2 var(--ui);color:var(--ink);border:1px solid var(--line2);border-radius:8px;padding:6px 8px;background:#fff;min-height:34px}
+#ora-status{font:13px/1.3 var(--ui);color:var(--ink2)}
+#ora-status:empty{display:none}
+/* the sentence being read */
+.ra-now{background-color:var(--blue-t)!important;box-shadow:-6px 0 0 var(--blue-t),inset 3px 0 0 var(--blue)!important;border-radius:2px;transition:background-color .2s}
+.tab.ra-now{box-shadow:inset 0 -2px 0 var(--blue)!important}
+/* closed tabs lay out for one synchronous moment while the reading list is made (never painted) */
+.ra-measure .panel{display:block!important}
+@media (max-width:560px){.ra-top{gap:8px 10px}.ra-k{flex-basis:100%;margin:0}.ra-b{padding:7px 13px}#ora-play{min-width:96px}}
+@media (prefers-reduced-motion:reduce){.ra-now{transition:none}}
+@media print{.ra-top{display:none!important}.ra-now{background:none!important;box-shadow:none!important}}
+</style>
 </head>
 <body>
 <header class="hero"><div class="wrap">
@@ -348,6 +372,17 @@ footer.foot .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:
     <div>
       <div class="kicker">Algebra 2 Honors &middot; Absolute Value and Piecewise Functions</div>
       <h1>Piecewise Functions and Their Graphs<span class="hon">Honors</span></h1>
+<div class="ra-top" data-ra-skip>
+<div id="optima-read-aloud" role="group" aria-label="Read aloud">
+  <span class="ra-k" aria-hidden="true">Read aloud</span>
+  <button id="ora-play" class="ra-b" type="button" aria-label="Listen to this lesson"><span class="ra-i" aria-hidden="true">&#9654;&#xFE0E;</span><span class="ra-l">Listen</span></button>
+  <button id="ora-stop" class="ra-b" type="button" aria-label="Stop reading" disabled><span class="ra-i" aria-hidden="true">&#9632;&#xFE0E;</span><span>Stop</span></button>
+  <label class="ra-speed">Speed <select id="ora-rate" aria-label="Reading speed"><option value="0.8">Slower</option><option value="1" selected>Normal</option><option value="1.25">Faster</option></select></label>
+  <span id="ora-status" role="status" aria-live="polite"></span>
+</div>
+</div>
+
+
       <div class="focusq"><div class="label">Focus</div><p>Some rules change partway: a parking fee, a tax bracket, a phone plan. How do you write, evaluate, and graph a function built from different pieces on different intervals?</p></div>
       <details class="objs"><summary>Objectives</summary><ul><li>Read and evaluate piecewise-defined functions.</li><li>Graph piecewise functions, using open and closed endpoints correctly.</li><li>Write a piecewise function from a graph or a description.</li><li>Rewrite an absolute value function as a piecewise function.</li></ul></details>
     </div>
@@ -637,7 +672,8 @@ function switchTab(id, noScroll){
   var seen = (STORE.get('seen') || '').split(',').filter(Boolean);
   if (seen.indexOf(id) < 0) { seen.push(id); STORE.set('seen', seen.join(',')); }
   $$('.tab').forEach(function(b){ b.classList.toggle('seen', seen.indexOf(b.dataset.tab) > -1 && b.dataset.tab !== id); });
-  if (!noScroll) { var t = $('.tabs'); if (t && window.scrollY > t.offsetTop) window.scrollTo({ top: t.offsetTop, behavior: 'smooth' }); }
+  /* the opened tab starts at its top: scrollIntoView also moves a Canvas page that frames the lesson; the scroll margin keeps the sticky tab bar off the text */
+  if (!noScroll) { var t = $('.tabs'), p = document.getElementById('tab-' + id); if (p) { p.style.scrollMarginTop = (t ? t.offsetHeight : 0) + 'px'; p.scrollIntoView({ block: 'start', behavior: 'smooth' }); } }
   document.dispatchEvent(new CustomEvent('tabchange', { detail: id }));
   psetScore();
 }
@@ -1058,6 +1094,169 @@ psetScore();
     if (STORE.get('vo-' + card.dataset.clip) === '1') { show(steps.length - 1); fill.style.width = '100%'; btn.innerHTML = '&#8635; Replay'; card.classList.add('finished'); }
     else show(-1);
   });
+})();
+
+</script>
+
+<script>
+/* Whole-lesson read-aloud (#optima-read-aloud) for the HS math kit (kitA1), 2026-12-03. Port of the ELA kit E reader:
+   the Optima read-aloud snippet's speech (Web Speech, one sentence at a time, Listen / Pause / Resume / Stop, three speeds),
+   taught the tabbed page. Runs after core.js, vo.js and walk.js (uses CFG, TEACHER, TABS, switchTab and the tabchange event).
+
+   "The whole lesson": the header (kicker, title, focus question, objectives, figure caption), then every tab in tab order:
+   the tab's name, then its own text from top to bottom (readings, directions, questions with their choices, glossary).
+   The tab being read opens as the reading reaches it, and the sentence being read is tinted.
+   Never read: anything the page is not showing (feedback not yet revealed, closed hints), attributes, control buttons
+   (tabs, Next, Check, PDF), the side drawers (calculator, Ask), the Problem Set status row, pictures and charts (SVG),
+   embedded interactives, and the walk's view. A teacher card is announced in one line (it has its own voice and Play
+   button); a walk is announced in one line. Starting the reader pauses a playing teacher card, and a teacher card that
+   starts playing pauses the reader, so two voices never overlap. */
+(function readAloud(){
+  var root = document.getElementById('optima-read-aloud'); if (!root) return;
+  var playBtn = document.getElementById('ora-play'), stopBtn = document.getElementById('ora-stop');
+  var rateSel = document.getElementById('ora-rate'), statusEl = document.getElementById('ora-status');
+  var SS = window.speechSynthesis;
+  if (!SS || !('SpeechSynthesisUtterance' in window)) {
+    playBtn.disabled = true; rateSel.disabled = true; statusEl.textContent = 'Read-aloud is not supported in this browser.'; return;
+  }
+  var WHO = (typeof TEACHER !== 'undefined' && TEACHER.short) || 'your teacher';
+
+  /* ---------- voices (as in the snippet) ---------- */
+  var voices = [];
+  function loadVoices(){ try { voices = SS.getVoices() || []; } catch(e){ voices = []; } }
+  loadVoices();
+  if (SS.addEventListener) SS.addEventListener('voiceschanged', loadVoices); else if ('onvoiceschanged' in SS) SS.onvoiceschanged = loadVoices;
+  function pickVoice(){
+    if (!voices.length) loadVoices();
+    var en = voices.filter(function(v){ return /^en/i.test(v.lang); });
+    return en.filter(function(v){ return /natural/i.test(v.name); })[0] || en.filter(function(v){ return /google us english/i.test(v.name); })[0] ||
+      en.filter(function(v){ return v.default; })[0] || en[0] || null;
+  }
+
+  /* ---------- what is read ---------- */
+  var SKIP = '#optima-read-aloud,.ra-top,[data-ra-skip],script,style,select,noscript,iframe,textarea,input,svg,canvas,[aria-hidden="true"],' +
+    '.tabs,.brand,.rail,.sec-h .num,.drawer,.pdfbar,.pset-top,.score,.mq-keys,.mq-prev,.print-note,.missing,.pg-note,.foot,' +
+    /* control buttons; other buttons are choices and are read as written */
+    '.btn,.tab,.next,[data-go]';
+  var BLOCK = 'p,li,h1,h2,h3,h4,h5,h6,blockquote,td,th,dt,dd,figcaption,summary,label,.opt,.cap,.kicker,div';
+  var SYMBOLS = /[\u{1F300}-\u{1FAFF}\u{2190}-\u{21FF}\u{2300}-\u{23FF}\u{25A0}-\u{27BF}\u{2B00}-\u{2BFF}\u{FE00}-\u{FE0F}\u{200D}\u{20E3}]/gu;
+  var ABBR = /(?:^|[\s(])(?:Mr|Mrs|Dr|St|vs|No|e\.g|i\.e|p|pp|[A-Z])\.$/;
+  var END = /[.!?]["”’')\]]*$/;
+
+  function shown(el){
+    var d = el.closest('details.objs'); if (d) el = d;   /* objectives: folded, but the lesson's own text */
+    if (!el.getClientRects().length) return false;
+    return getComputedStyle(el).visibility !== 'hidden';
+  }
+  function sentences(text){
+    var clean = text.replace(SYMBOLS, '').replace(/\s+/g, ' ').replace(/ ([.,;:!?)”’])/g, '$1').trim(); if (!clean) return [];
+    var out = [], buf = '';
+    clean.split(' ').forEach(function(w){
+      buf += (buf ? ' ' : '') + w;
+      if (END.test(w) && !ABBR.test(buf)) { out.push(buf); buf = ''; }
+    });
+    if (buf) out.push(buf);
+    return out.filter(function(s){ return /[A-Za-z0-9]/.test(s); });
+  }
+  function cardLine(card){
+    var t = card.querySelector('.vo-title'), title = t ? t.textContent.replace(/\s+/g, ' ').trim() : '';
+    return 'Teacher card' + (title ? ': ' + title.replace(/[.!?]$/, '') : '') + '. Press Play on the card to hear ' + WHO + '.';
+  }
+  function collect(roots){
+    var items = [], cards = [], walked = false;
+    document.documentElement.classList.add('ra-measure');   /* closed tabs lay out for one synchronous moment, so hidden parts can be told apart */
+    try {
+      roots.forEach(function(r){
+        if (!r) return;
+        var tw = document.createTreeWalker(r, NodeFilter.SHOW_TEXT, null, false), n;
+        while ((n = tw.nextNode())) {
+          if (!/\S/.test(n.nodeValue)) continue;
+          var el = n.parentElement; if (!el) continue;
+          var card = el.closest('.vo');
+          if (card) { if (cards.indexOf(card) < 0) { cards.push(card); items.push({ el: card, text: cardLine(card), line: true }); } continue; }
+          var walk = el.closest('.gw-walk');
+          if (walk) { if (!walked) { walked = true; items.push({ el: walk, text: 'Here the walk begins. It has its own controls: walk to each place and answer there.', line: true }); } continue; }
+          if (el.closest(SKIP)) continue;
+          if (!shown(el)) continue;
+          var block = el.closest(BLOCK) || r, last = items[items.length - 1];
+          if (last && last.el === block && !last.line) last.text += ' ' + n.nodeValue;
+          else items.push({ el: block, text: n.nodeValue });
+        }
+      });
+    } finally { document.documentElement.classList.remove('ra-measure'); }
+    var q = [];
+    items.forEach(function(it){ (it.line ? [it.text] : sentences(it.text)).forEach(function(s){ q.push({ el: it.el, text: s }); }); });
+    return q;
+  }
+  function tabBtn(id){ return document.querySelector('.tab[data-tab="' + id + '"]'); }
+  function tabTitle(id){ var b = tabBtn(id); if (!b) return id; var c = b.cloneNode(true); [].forEach.call(c.querySelectorAll('.n'), function(x){ x.remove(); }); return c.textContent.replace(/\s+/g, ' ').trim(); }
+  function sectionItems(id){
+    if (!id) return collect([document.querySelector('.hero')]);
+    var k = TABS.indexOf(id), b = tabBtn(id);
+    return [{ el: b, text: 'Tab ' + (k + 1) + ', ' + tabTitle(id) + '.' }].concat(collect([document.getElementById('tab-' + id)]));
+  }
+
+  /* ---------- player ---------- */
+  var S = { playing: false, paused: false, items: [], i: 0, sec: 0, gen: 0, label: '' };
+  var SECS = [''].concat(typeof TABS !== 'undefined' ? TABS : []), AUTO = false, SELF = false, lit = null;
+  function setBtn(glyph, text, aria){ playBtn.querySelector('.ra-i').innerHTML = glyph; playBtn.querySelector('.ra-l').textContent = text; playBtn.setAttribute('aria-label', aria); }
+  function paint(){
+    if (!S.playing) setBtn('&#9654;&#xFE0E;', 'Listen', 'Listen to this lesson');
+    else if (S.paused) setBtn('&#9654;&#xFE0E;', 'Resume', 'Resume reading');
+    else setBtn('&#10074;&#10074;', 'Pause', 'Pause reading');
+    stopBtn.disabled = !S.playing;
+    root.classList.toggle('ra-on', S.playing && !S.paused);
+  }
+  function say(t){ statusEl.textContent = t; }
+  function light(el){
+    if (el === lit) return; unlight(); lit = el;
+    if (!el) return;
+    el.classList.add('ra-now');
+    try { el.scrollIntoView({ behavior: 'smooth', block: 'nearest' }); } catch(e){}
+  }
+  function unlight(){ if (lit) lit.classList.remove('ra-now'); lit = null; }
+  function hush(){ S.gen++; try { SS.cancel(); } catch(e){} }
+  function finish(msg){ hush(); S.playing = false; S.paused = false; S.items = []; S.i = 0; unlight(); paint(); say(msg || ''); }
+  function enter(k){
+    S.sec = k; var id = SECS[k];
+    if (id) { var on = document.querySelector('.tab.on'); if (!on || on.dataset.tab !== id) { AUTO = true; try { switchTab(id, true); } finally { AUTO = false; } } }
+    S.items = sectionItems(id); S.i = 0; S.label = id ? tabTitle(id) : (CFG.title || 'This lesson');
+  }
+  function speakCur(){
+    if (!S.playing || S.paused) return;
+    while (S.i >= S.items.length) {
+      if (S.sec + 1 >= SECS.length) { finish('Finished reading this lesson.'); return; }
+      enter(S.sec + 1);
+    }
+    var it = S.items[S.i], my = ++S.gen, u = new SpeechSynthesisUtterance(it.text);
+    light(it.el);
+    u.rate = parseFloat(rateSel.value) || 1; var v = pickVoice(); if (v) u.voice = v;
+    u.onend = function(){ if (my !== S.gen) return; S.i++; speakCur(); };
+    u.onerror = function(e){ if (my !== S.gen || (e && (e.error === 'canceled' || e.error === 'interrupted'))) return; S.i++; speakCur(); };
+    say('Reading: ' + S.label);
+    SS.speak(u);
+  }
+  function quietOthers(){ SELF = true; try { document.dispatchEvent(new CustomEvent('ra-play')); } finally { SELF = false; } }
+  function start(){ finish(''); quietOthers(); S.playing = true; S.paused = false; enter(0); paint(); speakCur(); }
+  function pause(){ if (!S.playing || S.paused) return; hush(); S.paused = true; paint(); say('Paused: ' + S.label); }
+  function resume(){ if (!S.playing || !S.paused) return; quietOthers(); S.paused = false; paint(); speakCur(); }
+
+  playBtn.addEventListener('click', function(){ if (!S.playing) start(); else if (S.paused) resume(); else pause(); });
+  stopBtn.addEventListener('click', function(){ finish(''); });
+  /* a new speed restarts the sentence being read */
+  rateSel.addEventListener('change', function(){ if (S.playing && !S.paused) { hush(); setTimeout(speakCur, 60); } });
+  /* the student changes tab: the reading moves to the start of that tab */
+  document.addEventListener('tabchange', function(e){
+    if (AUTO || !S.playing) return;
+    var k = SECS.indexOf(e.detail); if (k < 0) return;
+    hush(); unlight(); enter(k);
+    if (S.paused) { paint(); say('Paused: ' + S.label); } else speakCur();
+  });
+  /* a teacher card starts: reading pauses so two voices never overlap */
+  document.addEventListener('vo-play', function(){ if (!SELF) pause(); });
+  window.addEventListener('pagehide', function(){ hush(); });
+  paint();
+  window.optimaReadAloud = { state: function(){ return { playing: S.playing, paused: S.paused, i: S.i, n: S.items.length, tab: SECS[S.sec] || '' }; }, collect: sectionItems };
 })();
 
 </script>

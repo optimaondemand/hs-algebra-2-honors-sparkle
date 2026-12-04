@@ -7,6 +7,32 @@
 <style>html,body{margin:0;padding:0;background:#fff}body{font-family:Lato,"Helvetica Neue",Helvetica,Arial,sans-serif;font-size:16px;line-height:1.5;color:#2d3b45}img{max-width:100%;height:auto}video{max-width:100%;height:auto}</style>
 <script>window.MathJax={tex:{inlineMath:[["\\(","\\)"]],displayMath:[["\\[","\\]"],["$$","$$"]],processEscapes:true},options:{skipHtmlTags:["script","noscript","style","textarea","pre","code"]}};</script>
 <script async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+<style>
+:root{--line:#D0D9E8;--line2:#c3cedf;--blue:#1F5FA8;--blue-t:#EAF2FB;--ink:#0E1C42;--ink2:#33415c;--muted:#5b6782;--ui:Lato,"Helvetica Neue",Helvetica,Arial,sans-serif}
+.ra-top{margin:0!important;padding:10px 34px!important;background:#fff}
+/* ---------- whole-lesson read-aloud (#optima-read-aloud): one slim bar under the lesson title (port of the ELA kit E bar, 2026-12-03) ---------- */
+.ra-top{display:flex;align-items:center;flex-wrap:wrap;gap:8px 14px;margin:10px 0 14px;padding:8px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+#optima-read-aloud{display:flex;align-items:center;flex-wrap:wrap;gap:8px 10px;flex:1 1 auto;min-width:0}
+.ra-k{font:600 11.5px/1.3 var(--ui);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-right:2px}
+.ra-b{display:inline-flex;align-items:center;gap:7px;min-height:34px;border:1px solid var(--line2);background:#fff;color:var(--ink);border-radius:999px;padding:7px 15px;font:600 13.5px/1 var(--ui);cursor:pointer;transition:border-color .15s,background .15s}
+.ra-b:hover:not(:disabled){border-color:var(--ink)}
+.ra-b:disabled{opacity:.45;cursor:default}
+.ra-b .ra-i{font-size:11px;line-height:1}
+#ora-play{background:var(--blue);border-color:var(--blue);color:#fff;min-width:104px;justify-content:center}
+#ora-play:hover:not(:disabled){background:var(--ink);border-color:var(--ink)}
+.ra-speed{display:inline-flex;align-items:center;gap:6px;font:600 12.5px/1 var(--ui);color:var(--muted)}
+#ora-rate{font:500 13.5px/1.2 var(--ui);color:var(--ink);border:1px solid var(--line2);border-radius:8px;padding:6px 8px;background:#fff;min-height:34px}
+#ora-status{font:13px/1.3 var(--ui);color:var(--ink2)}
+#ora-status:empty{display:none}
+/* the sentence being read */
+.ra-now{background-color:var(--blue-t)!important;box-shadow:-6px 0 0 var(--blue-t),inset 3px 0 0 var(--blue)!important;border-radius:2px;transition:background-color .2s}
+.tab.ra-now{box-shadow:inset 0 -2px 0 var(--blue)!important}
+/* closed tabs lay out for one synchronous moment while the reading list is made (never painted) */
+.ra-measure .panel{display:block!important}
+@media (max-width:560px){.ra-top{gap:8px 10px}.ra-k{flex-basis:100%;margin:0}.ra-b{padding:7px 13px}#ora-play{min-width:96px}}
+@media (prefers-reduced-motion:reduce){.ra-now{transition:none}}
+@media print{.ra-top{display:none!important}.ra-now{background:none!important;box-shadow:none!important}}
+</style>
 </head>
 <body>
 <div style="background: #0E1C42; border-bottom: 5px solid #55C8E8; padding: 22px 34px;">
@@ -19,6 +45,16 @@
     </div>
     <div style="font-size: 36px; color: #ffffff; margin-bottom: 6px;">ALGEBRA 2</div>
 </div>
+<div class="ra-top" data-ra-skip>
+<div id="optima-read-aloud" role="group" aria-label="Read aloud">
+  <span class="ra-k" aria-hidden="true">Read aloud</span>
+  <button id="ora-play" class="ra-b" type="button" aria-label="Listen to this lesson"><span class="ra-i" aria-hidden="true">&#9654;&#xFE0E;</span><span class="ra-l">Listen</span></button>
+  <button id="ora-stop" class="ra-b" type="button" aria-label="Stop reading" disabled><span class="ra-i" aria-hidden="true">&#9632;&#xFE0E;</span><span>Stop</span></button>
+  <label class="ra-speed">Speed <select id="ora-rate" aria-label="Reading speed"><option value="0.8">Slower</option><option value="1" selected>Normal</option><option value="1.25">Faster</option></select></label>
+  <span id="ora-status" role="status" aria-live="polite"></span>
+</div>
+</div>
+
 
 <div style="background: #FFFFFF; border-bottom: 2px solid #D0D9E8; display: flex; flex-wrap: wrap;">
     <div style="flex: 1; min-width: 150px; padding: 12px 16px; border-right: 1px solid #D0D9E8;">
@@ -52,6 +88,52 @@
     <div style="font-size: 13px; color: rgba(255,255,255,0.65); margin-bottom: 4px;">13.04 &middot; Independent Practice</div>
     <div style="font-size: 12px; color: rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
 </div>
+
+<script>
+/* Whole-lesson read-aloud (#optima-read-aloud) for one-section pages (Wiris practice, checks, reviews, assessments).
+   Same bar and controls as the sparkle lessons: reads the page top to bottom, one sentence at a time (Web Speech). */
+(function(){
+  var root = document.getElementById('optima-read-aloud'); if (!root) return;
+  var play = document.getElementById('ora-play'), stop = document.getElementById('ora-stop'), rate = document.getElementById('ora-rate'), status = document.getElementById('ora-status');
+  var synth = window.speechSynthesis;
+  if (!synth || typeof SpeechSynthesisUtterance === 'undefined') { play.disabled = true; status.textContent = 'Read aloud is not available in this browser.'; return; }
+  var BLOCK = 'p,li,h1,h2,h3,h4,td,th,figcaption,div';
+  function items(){
+    var out = [], tw = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, null, false), n, last = null;
+    while ((n = tw.nextNode())) {
+      if (!/\S/.test(n.nodeValue)) continue;
+      var el = n.parentElement; if (!el || el.closest('.ra-top,script,style,noscript,[aria-hidden="true"]')) continue;
+      if (!el.getClientRects().length) continue;
+      var b = el.closest(BLOCK) || document.body;
+      if (last && last.el === b) last.text += ' ' + n.nodeValue; else { last = { el: b, text: n.nodeValue }; out.push(last); }
+    }
+    var q = [];
+    out.forEach(function(it){ (it.text.replace(/\s+/g, ' ').replace(/·/g, ',').match(/[^.!?]+[.!?]*/g) || []).forEach(function(s){ if (/[A-Za-z0-9]/.test(s)) q.push({ el: it.el, text: s.trim() }); }); });
+    return q;
+  }
+  var S = { q: [], i: 0, playing: false, paused: false, lit: null };
+  function light(el){ if (S.lit) S.lit.classList.remove('ra-now'); S.lit = el; if (el) { el.classList.add('ra-now'); try { el.scrollIntoView({ behavior: 'smooth', block: 'nearest' }); } catch(e){} } }
+  function label(t, icon){ play.querySelector('.ra-l').textContent = t; play.querySelector('.ra-i').innerHTML = icon; }
+  function next(){
+    if (!S.playing || S.paused) return;
+    if (S.i >= S.q.length) { end(); status.textContent = 'Finished.'; return; }
+    var it = S.q[S.i], u = new SpeechSynthesisUtterance(it.text);
+    u.rate = parseFloat(rate.value) || 1; light(it.el);
+    u.onend = function(){ if (S.playing && !S.paused) { S.i++; next(); } };
+    u.onerror = function(){ if (S.playing && !S.paused) { S.i++; next(); } };
+    synth.speak(u);
+  }
+  function end(){ S.playing = false; S.paused = false; synth.cancel(); light(null); label('Listen', '&#9654;&#xFE0E;'); stop.disabled = true; }
+  play.addEventListener('click', function(){
+    if (!S.playing) { S.q = items(); S.i = 0; S.playing = true; S.paused = false; stop.disabled = false; status.textContent = ''; label('Pause', '&#10074;&#10074;'); next(); }
+    else if (!S.paused) { S.paused = true; synth.cancel(); label('Resume', '&#9654;&#xFE0E;'); }
+    else { S.paused = false; label('Pause', '&#10074;&#10074;'); next(); }
+  });
+  stop.addEventListener('click', end);
+  rate.addEventListener('change', function(){ if (S.playing && !S.paused) { synth.cancel(); next(); } });
+  window.addEventListener('pagehide', function(){ synth.cancel(); });
+})();
+</script>
 
 </body>
 </html>
