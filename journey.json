@@ -8,157 +8,1042 @@
    "title": "Rational Exponents and Radical Expressions",
    "weeks": [
     {
-     "week": "Week 1",
+     "week": 1,
      "items": [
       {
        "order": 1,
        "type": "lesson",
        "label": "8.01a",
        "title": "Rational Exponents",
+       "honors_only": false,
        "path": "s2/module-8/lesson-8-01a-rational-exponents.html",
-       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-8/lesson-8-01a-rational-exponents.html",
-       "note": "Narrated (audio done) \u00b7 3D slot"
+       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-8/lesson-8-01a-rational-exponents.html"
       },
       {
        "order": 2,
        "type": "wiris",
        "label": "8.01a",
-       "title": "Independent Practice",
+       "title": "lesson-8-01a-independent-practice.html",
+       "honors_only": false,
        "path": "s2/module-8/lesson-8-01a-independent-practice.html",
-       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-8/lesson-8-01a-independent-practice.html",
-       "note": ""
+       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-8/lesson-8-01a-independent-practice.html"
       },
       {
        "order": 3,
        "type": "lesson",
        "label": "8.01b",
        "title": "The Number e",
+       "honors_only": false,
        "path": "s2/module-8/lesson-8-01b-the-number-e.html",
-       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-8/lesson-8-01b-the-number-e.html",
-       "note": "Narration scripts ready, audio to make \u00b7 3D slot"
+       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-8/lesson-8-01b-the-number-e.html"
       },
       {
        "order": 4,
        "type": "wiris",
        "label": "8.01b",
-       "title": "Independent Practice",
+       "title": "lesson-8-01b-independent-practice.html",
+       "honors_only": false,
        "path": "s2/module-8/lesson-8-01b-independent-practice.html",
-       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-8/lesson-8-01b-independent-practice.html",
-       "note": ""
+       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-8/lesson-8-01b-independent-practice.html"
       },
       {
        "order": 5,
        "type": "wcheck",
        "label": "8.01",
-       "title": "Mid-Module Check (8.01a and 8.01b)",
+       "title": "lesson-8-01-mid-module-check.html",
+       "honors_only": false,
        "path": "s2/module-8/lesson-8-01-mid-module-check.html",
-       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-8/lesson-8-01-mid-module-check.html",
-       "note": ""
+       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-8/lesson-8-01-mid-module-check.html"
       },
       {
        "order": 6,
        "type": "lesson",
        "label": "8.02",
        "title": "Radical Expressions",
+       "honors_only": false,
        "path": "s2/module-8/lesson-8-02-radical-expressions.html",
-       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-8/lesson-8-02-radical-expressions.html",
-       "note": "Narration scripts ready, audio to make \u00b7 3D slot"
+       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-8/lesson-8-02-radical-expressions.html"
       },
       {
        "order": 7,
        "type": "wiris",
        "label": "8.02",
-       "title": "Independent Practice",
+       "title": "lesson-8-02-independent-practice.html",
+       "honors_only": false,
        "path": "s2/module-8/lesson-8-02-independent-practice.html",
-       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-8/lesson-8-02-independent-practice.html",
-       "note": ""
+       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-8/lesson-8-02-independent-practice.html"
       },
       {
        "order": 8,
        "type": "lesson",
        "label": "8.03",
        "title": "Adding and Subtracting Radical Expressions",
+       "honors_only": false,
        "path": "s2/module-8/lesson-8-03-adding-and-subtracting-radical-expressions.html",
-       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-8/lesson-8-03-adding-and-subtracting-radical-expressions.html",
-       "note": "Narration scripts ready, audio to make \u00b7 3D slot"
+       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-8/lesson-8-03-adding-and-subtracting-radical-expressions.html"
       },
       {
        "order": 9,
        "type": "wiris",
        "label": "8.03",
-       "title": "Independent Practice",
+       "title": "lesson-8-03-independent-practice.html",
+       "honors_only": false,
        "path": "s2/module-8/lesson-8-03-independent-practice.html",
-       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-8/lesson-8-03-independent-practice.html",
-       "note": ""
+       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-8/lesson-8-03-independent-practice.html"
       },
       {
        "order": 10,
        "type": "check",
        "label": "W1",
        "title": "Week 1 Check",
+       "honors_only": false,
        "path": "s2/module-8/week-1-check.html",
-       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-8/week-1-check.html",
-       "note": "Covers 8.01a to 8.03"
+       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-8/week-1-check.html"
       }
      ]
     },
     {
-     "week": "Week 2",
+     "week": 2,
      "items": [
       {
        "order": 11,
        "type": "lesson",
        "label": "8.04",
        "title": "Multiplying and Dividing Radical Expressions",
+       "honors_only": false,
        "path": "s2/module-8/lesson-8-04-multiplying-and-dividing-radical-expressions.html",
-       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-8/lesson-8-04-multiplying-and-dividing-radical-expressions.html",
-       "note": "New in sparkle \u00b7 narration scripts ready, audio to make \u00b7 3D slot"
+       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-8/lesson-8-04-multiplying-and-dividing-radical-expressions.html"
       },
       {
        "order": 12,
        "type": "wiris",
        "label": "8.04",
-       "title": "Independent Practice",
+       "title": "lesson-8-04-independent-practice.html",
+       "honors_only": false,
        "path": "s2/module-8/lesson-8-04-independent-practice.html",
-       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-8/lesson-8-04-independent-practice.html",
-       "note": ""
+       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-8/lesson-8-04-independent-practice.html"
       },
       {
        "order": 13,
        "type": "project",
        "label": "M8",
        "title": "Module 8 Project: The Twelfth Root of Two",
+       "honors_only": false,
        "path": "s2/module-8/module-8-project-the-twelfth-root-of-two.html",
-       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-8/module-8-project-the-twelfth-root-of-two.html",
-       "note": "Narration script ready, audio to make \u00b7 3D slot"
+       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-8/module-8-project-the-twelfth-root-of-two.html"
       },
       {
        "order": 14,
        "type": "review",
        "label": "M8",
-       "title": "Module 8 Summative Review",
+       "title": "module-8-summative-review.html",
+       "honors_only": false,
        "path": "s2/module-8/module-8-summative-review.html",
-       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-8/module-8-summative-review.html",
-       "note": ""
+       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-8/module-8-summative-review.html"
       },
       {
        "order": 15,
        "type": "assess",
        "label": "M8",
-       "title": "Module 8 Summative Assessment",
+       "title": "module-8-summative-assessment.html",
+       "honors_only": false,
        "path": "s2/module-8/module-8-summative-assessment.html",
-       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-8/module-8-summative-assessment.html",
-       "note": ""
+       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-8/module-8-summative-assessment.html"
       }
      ]
     }
-   ]
-  }
- ],
- "teacher_resources": [
+   ],
+   "teacher_resource": "s2/teacher-resources/module-8-lesson-maps.html"
+  },
   {
-   "title": "Module 8 Lesson Maps",
-   "path": "s2/teacher-resources/module-8-lesson-maps.html"
+   "module": 9,
+   "title": "Logarithmic Expressions and Equations",
+   "weeks": [
+    {
+     "week": 1,
+     "items": [
+      {
+       "order": 1,
+       "type": "lesson",
+       "label": "9.01",
+       "title": "Logarithms and Natural Logarithms",
+       "honors_only": false,
+       "path": "s2/module-9/lesson-9-01-logarithms-and-natural-logarithms.html",
+       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-9/lesson-9-01-logarithms-and-natural-logarithms.html"
+      },
+      {
+       "order": 2,
+       "type": "wiris",
+       "label": "9.01",
+       "title": "lesson-9-01-independent-practice.html",
+       "honors_only": false,
+       "path": "s2/module-9/lesson-9-01-independent-practice.html",
+       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-9/lesson-9-01-independent-practice.html"
+      },
+      {
+       "order": 3,
+       "type": "lesson",
+       "label": "9.02",
+       "title": "Properties of Logarithms",
+       "honors_only": false,
+       "path": "s2/module-9/lesson-9-02-properties-of-logarithms.html",
+       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-9/lesson-9-02-properties-of-logarithms.html"
+      },
+      {
+       "order": 4,
+       "type": "wiris",
+       "label": "9.02",
+       "title": "lesson-9-02-independent-practice.html",
+       "honors_only": false,
+       "path": "s2/module-9/lesson-9-02-independent-practice.html",
+       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-9/lesson-9-02-independent-practice.html"
+      },
+      {
+       "order": 5,
+       "type": "wcheck",
+       "label": "",
+       "title": "lessons-9-01-9-02-mid-module-check.html",
+       "honors_only": false,
+       "path": "s2/module-9/lessons-9-01-9-02-mid-module-check.html",
+       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-9/lessons-9-01-9-02-mid-module-check.html"
+      }
+     ]
+    },
+    {
+     "week": 2,
+     "items": [
+      {
+       "order": 6,
+       "type": "lesson",
+       "label": "9.03",
+       "title": "Solving Exponential Equations with a Common Base",
+       "honors_only": false,
+       "path": "s2/module-9/lesson-9-03-solving-one-variable-exponential-equations-same-base.html",
+       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-9/lesson-9-03-solving-one-variable-exponential-equations-same-base.html"
+      },
+      {
+       "order": 7,
+       "type": "wiris",
+       "label": "9.03",
+       "title": "lesson-9-03-independent-practice.html",
+       "honors_only": false,
+       "path": "s2/module-9/lesson-9-03-independent-practice.html",
+       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-9/lesson-9-03-independent-practice.html"
+      },
+      {
+       "order": 8,
+       "type": "lesson",
+       "label": "9.04",
+       "title": "Solving Exponential Equations with Logarithms",
+       "honors_only": false,
+       "path": "s2/module-9/lesson-9-04-solving-one-variable-exponential-equations.html",
+       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-9/lesson-9-04-solving-one-variable-exponential-equations.html"
+      },
+      {
+       "order": 9,
+       "type": "wiris",
+       "label": "9.04",
+       "title": "lesson-9-04-independent-practice.html",
+       "honors_only": false,
+       "path": "s2/module-9/lesson-9-04-independent-practice.html",
+       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-9/lesson-9-04-independent-practice.html"
+      },
+      {
+       "order": 10,
+       "type": "lesson",
+       "label": "9.05",
+       "title": "Solving Logarithmic Equations",
+       "honors_only": false,
+       "path": "s2/module-9/lesson-9-05-solving-one-variable-logarithmic-equations.html",
+       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-9/lesson-9-05-solving-one-variable-logarithmic-equations.html"
+      },
+      {
+       "order": 11,
+       "type": "wiris",
+       "label": "9.05",
+       "title": "lesson-9-05-independent-practice.html",
+       "honors_only": false,
+       "path": "s2/module-9/lesson-9-05-independent-practice.html",
+       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-9/lesson-9-05-independent-practice.html"
+      },
+      {
+       "order": 12,
+       "type": "project",
+       "label": "M9",
+       "title": "Module 9 Project: Loud and Clear",
+       "honors_only": false,
+       "path": "s2/module-9/module-9-project-loud-and-clear.html",
+       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-9/module-9-project-loud-and-clear.html"
+      },
+      {
+       "order": 13,
+       "type": "review",
+       "label": "M9",
+       "title": "module-9-summative-review.html",
+       "honors_only": false,
+       "path": "s2/module-9/module-9-summative-review.html",
+       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-9/module-9-summative-review.html"
+      },
+      {
+       "order": 14,
+       "type": "assess",
+       "label": "M9",
+       "title": "module-9-summative-assessment.html",
+       "honors_only": false,
+       "path": "s2/module-9/module-9-summative-assessment.html",
+       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-9/module-9-summative-assessment.html"
+      }
+     ]
+    }
+   ],
+   "teacher_resource": "s2/teacher-resources/module-9-lesson-maps.html"
+  },
+  {
+   "module": 10,
+   "title": "Exponential and Logarithmic Functions",
+   "weeks": [
+    {
+     "week": 1,
+     "items": [
+      {
+       "order": 1,
+       "type": "lesson",
+       "label": "10.01",
+       "title": "Exponential Functions and Their Graphs",
+       "honors_only": false,
+       "path": "s2/module-10/lesson-10-01-exponential-functions-and-their-graphs.html",
+       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-10/lesson-10-01-exponential-functions-and-their-graphs.html"
+      },
+      {
+       "order": 2,
+       "type": "wiris",
+       "label": "10.01",
+       "title": "lesson-10-01-independent-practice.html",
+       "honors_only": false,
+       "path": "s2/module-10/lesson-10-01-independent-practice.html",
+       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-10/lesson-10-01-independent-practice.html"
+      },
+      {
+       "order": 3,
+       "type": "lesson",
+       "label": "10.02",
+       "title": "Transforming Exponential Functions",
+       "honors_only": false,
+       "path": "s2/module-10/lesson-10-02-transforming-exponential-functions.html",
+       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-10/lesson-10-02-transforming-exponential-functions.html"
+      },
+      {
+       "order": 4,
+       "type": "wiris",
+       "label": "10.02",
+       "title": "lesson-10-02-independent-practice.html",
+       "honors_only": false,
+       "path": "s2/module-10/lesson-10-02-independent-practice.html",
+       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-10/lesson-10-02-independent-practice.html"
+      },
+      {
+       "order": 5,
+       "type": "lesson",
+       "label": "10.03",
+       "title": "Solving Problems with Exponential Functions",
+       "honors_only": false,
+       "path": "s2/module-10/lesson-10-03-solving-exponential-functions.html",
+       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-10/lesson-10-03-solving-exponential-functions.html"
+      },
+      {
+       "order": 6,
+       "type": "wiris",
+       "label": "10.03",
+       "title": "lesson-10-03-independent-practice.html",
+       "honors_only": false,
+       "path": "s2/module-10/lesson-10-03-independent-practice.html",
+       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-10/lesson-10-03-independent-practice.html"
+      },
+      {
+       "order": 7,
+       "type": "wcheck",
+       "label": "",
+       "title": "lessons-10-01-10-03-mid-module-check.html",
+       "honors_only": false,
+       "path": "s2/module-10/lessons-10-01-10-03-mid-module-check.html",
+       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-10/lessons-10-01-10-03-mid-module-check.html"
+      }
+     ]
+    },
+    {
+     "week": 2,
+     "items": [
+      {
+       "order": 8,
+       "type": "lesson",
+       "label": "10.04",
+       "title": "Logarithmic Functions and Their Graphs",
+       "honors_only": false,
+       "path": "s2/module-10/lesson-10-04-logarithmic-functions-and-their-graphs.html",
+       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-10/lesson-10-04-logarithmic-functions-and-their-graphs.html"
+      },
+      {
+       "order": 9,
+       "type": "wiris",
+       "label": "10.04",
+       "title": "lesson-10-04-independent-practice.html",
+       "honors_only": false,
+       "path": "s2/module-10/lesson-10-04-independent-practice.html",
+       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-10/lesson-10-04-independent-practice.html"
+      },
+      {
+       "order": 10,
+       "type": "lesson",
+       "label": "10.05",
+       "title": "Transforming Logarithmic Functions",
+       "honors_only": false,
+       "path": "s2/module-10/lesson-10-05-transforming-logarithmic-functions.html",
+       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-10/lesson-10-05-transforming-logarithmic-functions.html"
+      },
+      {
+       "order": 11,
+       "type": "wiris",
+       "label": "10.05",
+       "title": "lesson-10-05-independent-practice.html",
+       "honors_only": false,
+       "path": "s2/module-10/lesson-10-05-independent-practice.html",
+       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-10/lesson-10-05-independent-practice.html"
+      },
+      {
+       "order": 12,
+       "type": "lesson",
+       "label": "10.06",
+       "title": "Solving Problems with Logarithmic Functions",
+       "honors_only": false,
+       "path": "s2/module-10/lesson-10-06-solving-logarithmic-functions.html",
+       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-10/lesson-10-06-solving-logarithmic-functions.html"
+      },
+      {
+       "order": 13,
+       "type": "wiris",
+       "label": "10.06",
+       "title": "lesson-10-06-independent-practice.html",
+       "honors_only": false,
+       "path": "s2/module-10/lesson-10-06-independent-practice.html",
+       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-10/lesson-10-06-independent-practice.html"
+      },
+      {
+       "order": 14,
+       "type": "project",
+       "label": "M10",
+       "title": "Module 10 Project: The Perfect Cup",
+       "honors_only": false,
+       "path": "s2/module-10/module-10-project-the-perfect-cup.html",
+       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-10/module-10-project-the-perfect-cup.html"
+      },
+      {
+       "order": 15,
+       "type": "review",
+       "label": "M10",
+       "title": "module-10-summative-review.html",
+       "honors_only": false,
+       "path": "s2/module-10/module-10-summative-review.html",
+       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-10/module-10-summative-review.html"
+      },
+      {
+       "order": 16,
+       "type": "assess",
+       "label": "M10",
+       "title": "module-10-summative-assessment.html",
+       "honors_only": false,
+       "path": "s2/module-10/module-10-summative-assessment.html",
+       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-10/module-10-summative-assessment.html"
+      }
+     ]
+    }
+   ],
+   "teacher_resource": "s2/teacher-resources/module-10-lesson-maps.html"
+  },
+  {
+   "module": 11,
+   "title": "Properties of Functions",
+   "weeks": [
+    {
+     "week": 1,
+     "items": [
+      {
+       "order": 1,
+       "type": "lesson",
+       "label": "11.01",
+       "title": "Arithmetic Sequences",
+       "honors_only": true,
+       "path": "s2/module-11/lesson-11-01-arithmetic-sequences-honors-only.html",
+       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-11/lesson-11-01-arithmetic-sequences-honors-only.html"
+      },
+      {
+       "order": 2,
+       "type": "lesson",
+       "label": "11.02",
+       "title": "Geometric Sequences",
+       "honors_only": true,
+       "path": "s2/module-11/lesson-11-02-geometric-sequences-honors-only.html",
+       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-11/lesson-11-02-geometric-sequences-honors-only.html"
+      },
+      {
+       "order": 3,
+       "type": "lesson",
+       "label": "11.03",
+       "title": "Identifying Function Types from Graphs and Equations",
+       "honors_only": false,
+       "path": "s2/module-11/lesson-11-03-identifying-function-types-from-graphs-equations.html",
+       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-11/lesson-11-03-identifying-function-types-from-graphs-equations.html"
+      },
+      {
+       "order": 4,
+       "type": "wiris",
+       "label": "11.03",
+       "title": "lesson-11-03-independent-practice.html",
+       "honors_only": false,
+       "path": "s2/module-11/lesson-11-03-independent-practice.html",
+       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-11/lesson-11-03-independent-practice.html"
+      },
+      {
+       "order": 5,
+       "type": "lesson",
+       "label": "11.04",
+       "title": "Identifying Function Types from Tables",
+       "honors_only": false,
+       "path": "s2/module-11/lesson-11-04-identifying-function-types-from-tables.html",
+       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-11/lesson-11-04-identifying-function-types-from-tables.html"
+      },
+      {
+       "order": 6,
+       "type": "wiris",
+       "label": "11.04",
+       "title": "lesson-11-04-independent-practice.html",
+       "honors_only": false,
+       "path": "s2/module-11/lesson-11-04-independent-practice.html",
+       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-11/lesson-11-04-independent-practice.html"
+      },
+      {
+       "order": 7,
+       "type": "lesson",
+       "label": "11.05",
+       "title": "Even, Odd, or Neither",
+       "honors_only": false,
+       "path": "s2/module-11/lesson-11-05-determining-even-odd-or-neither.html",
+       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-11/lesson-11-05-determining-even-odd-or-neither.html"
+      },
+      {
+       "order": 8,
+       "type": "wiris",
+       "label": "11.05",
+       "title": "lesson-11-05-independent-practice.html",
+       "honors_only": false,
+       "path": "s2/module-11/lesson-11-05-independent-practice.html",
+       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-11/lesson-11-05-independent-practice.html"
+      },
+      {
+       "order": 9,
+       "type": "wcheck",
+       "label": "",
+       "title": "lessons-11-03-11-05-mid-module-check.html",
+       "honors_only": false,
+       "path": "s2/module-11/lessons-11-03-11-05-mid-module-check.html",
+       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-11/lessons-11-03-11-05-mid-module-check.html"
+      }
+     ]
+    },
+    {
+     "week": 2,
+     "items": [
+      {
+       "order": 10,
+       "type": "lesson",
+       "label": "11.06",
+       "title": "Comparing Key Features of Different Functions",
+       "honors_only": false,
+       "path": "s2/module-11/lesson-11-06-comparing-key-features-of-different-functions.html",
+       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-11/lesson-11-06-comparing-key-features-of-different-functions.html"
+      },
+      {
+       "order": 11,
+       "type": "wiris",
+       "label": "11.06",
+       "title": "lesson-11-06-independent-practice.html",
+       "honors_only": false,
+       "path": "s2/module-11/lesson-11-06-independent-practice.html",
+       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-11/lesson-11-06-independent-practice.html"
+      },
+      {
+       "order": 12,
+       "type": "project",
+       "label": "M11",
+       "title": "Module 11 Project: Function Field Guide",
+       "honors_only": false,
+       "path": "s2/module-11/module-11-project-function-field-guide.html",
+       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-11/module-11-project-function-field-guide.html"
+      },
+      {
+       "order": 13,
+       "type": "review",
+       "label": "M11",
+       "title": "module-11-summative-review.html",
+       "honors_only": false,
+       "path": "s2/module-11/module-11-summative-review.html",
+       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-11/module-11-summative-review.html"
+      },
+      {
+       "order": 14,
+       "type": "assess",
+       "label": "M11",
+       "title": "module-11-summative-assessment.html",
+       "honors_only": false,
+       "path": "s2/module-11/module-11-summative-assessment.html",
+       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-11/module-11-summative-assessment.html"
+      },
+      {
+       "order": 15,
+       "type": "assess",
+       "label": "M11",
+       "title": "module-11-summative-assessment-honors-only.html",
+       "honors_only": true,
+       "path": "s2/module-11/module-11-summative-assessment-honors-only.html",
+       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-11/module-11-summative-assessment-honors-only.html"
+      }
+     ]
+    }
+   ],
+   "teacher_resource": "s2/teacher-resources/module-11-lesson-maps.html"
+  },
+  {
+   "module": 12,
+   "title": "Operations, Composition, and Inverses",
+   "weeks": [
+    {
+     "week": 1,
+     "items": [
+      {
+       "order": 1,
+       "type": "lesson",
+       "label": "12.01",
+       "title": "Operations on Functions",
+       "honors_only": false,
+       "path": "s2/module-12/lesson-12-01-operations-on-functions.html",
+       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-12/lesson-12-01-operations-on-functions.html"
+      },
+      {
+       "order": 2,
+       "type": "wiris",
+       "label": "12.01",
+       "title": "lesson-12-01-independent-practice.html",
+       "honors_only": false,
+       "path": "s2/module-12/lesson-12-01-independent-practice.html",
+       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-12/lesson-12-01-independent-practice.html"
+      },
+      {
+       "order": 3,
+       "type": "lesson",
+       "label": "12.02",
+       "title": "Composition of Functions",
+       "honors_only": false,
+       "path": "s2/module-12/lesson-12-02-composition-of-functions.html",
+       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-12/lesson-12-02-composition-of-functions.html"
+      },
+      {
+       "order": 4,
+       "type": "wiris",
+       "label": "12.02",
+       "title": "lesson-12-02-independent-practice.html",
+       "honors_only": false,
+       "path": "s2/module-12/lesson-12-02-independent-practice.html",
+       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-12/lesson-12-02-independent-practice.html"
+      },
+      {
+       "order": 5,
+       "type": "wcheck",
+       "label": "",
+       "title": "lessons-12-01-12-02-mid-module-check.html",
+       "honors_only": false,
+       "path": "s2/module-12/lessons-12-01-12-02-mid-module-check.html",
+       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-12/lessons-12-01-12-02-mid-module-check.html"
+      }
+     ]
+    },
+    {
+     "week": 2,
+     "items": [
+      {
+       "order": 6,
+       "type": "lesson",
+       "label": "12.03",
+       "title": "Inverse Functions from Graphs and Tables",
+       "honors_only": false,
+       "path": "s2/module-12/lesson-12-03-inverse-functions-given-graphs-or-tables.html",
+       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-12/lesson-12-03-inverse-functions-given-graphs-or-tables.html"
+      },
+      {
+       "order": 7,
+       "type": "wiris",
+       "label": "12.03",
+       "title": "lesson-12-03-independent-practice.html",
+       "honors_only": false,
+       "path": "s2/module-12/lesson-12-03-independent-practice.html",
+       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-12/lesson-12-03-independent-practice.html"
+      },
+      {
+       "order": 8,
+       "type": "lesson",
+       "label": "12.04",
+       "title": "Inverse Functions from Equations",
+       "honors_only": false,
+       "path": "s2/module-12/lesson-12-04-inverse-functions-given-equations.html",
+       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-12/lesson-12-04-inverse-functions-given-equations.html"
+      },
+      {
+       "order": 9,
+       "type": "wiris",
+       "label": "12.04",
+       "title": "lesson-12-04-independent-practice.html",
+       "honors_only": false,
+       "path": "s2/module-12/lesson-12-04-independent-practice.html",
+       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-12/lesson-12-04-independent-practice.html"
+      },
+      {
+       "order": 10,
+       "type": "project",
+       "label": "M12",
+       "title": "Module 12 Project: Secret Codes",
+       "honors_only": false,
+       "path": "s2/module-12/module-12-project-secret-codes.html",
+       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-12/module-12-project-secret-codes.html"
+      },
+      {
+       "order": 11,
+       "type": "review",
+       "label": "M12",
+       "title": "module-12-summative-review.html",
+       "honors_only": false,
+       "path": "s2/module-12/module-12-summative-review.html",
+       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-12/module-12-summative-review.html"
+      },
+      {
+       "order": 12,
+       "type": "assess",
+       "label": "M12",
+       "title": "module-12-summative-assessment.html",
+       "honors_only": false,
+       "path": "s2/module-12/module-12-summative-assessment.html",
+       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-12/module-12-summative-assessment.html"
+      }
+     ]
+    }
+   ],
+   "teacher_resource": "s2/teacher-resources/module-12-lesson-maps.html"
+  },
+  {
+   "module": 13,
+   "title": "Absolute Value and Piecewise Functions",
+   "weeks": [
+    {
+     "week": 1,
+     "items": [
+      {
+       "order": 1,
+       "type": "lesson",
+       "label": "13.01",
+       "title": "Absolute Value Equations",
+       "honors_only": false,
+       "path": "s2/module-13/lesson-13-01-one-variable-absolute-value-equations.html",
+       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-13/lesson-13-01-one-variable-absolute-value-equations.html"
+      },
+      {
+       "order": 2,
+       "type": "wiris",
+       "label": "13.01",
+       "title": "lesson-13-01-independent-practice.html",
+       "honors_only": false,
+       "path": "s2/module-13/lesson-13-01-independent-practice.html",
+       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-13/lesson-13-01-independent-practice.html"
+      },
+      {
+       "order": 3,
+       "type": "lesson",
+       "label": "13.02",
+       "title": "Absolute Value Inequalities",
+       "honors_only": false,
+       "path": "s2/module-13/lesson-13-02-one-variable-absolute-value-inequalites.html",
+       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-13/lesson-13-02-one-variable-absolute-value-inequalites.html"
+      },
+      {
+       "order": 4,
+       "type": "wiris",
+       "label": "13.02",
+       "title": "lesson-13-02-independent-practice.html",
+       "honors_only": false,
+       "path": "s2/module-13/lesson-13-02-independent-practice.html",
+       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-13/lesson-13-02-independent-practice.html"
+      },
+      {
+       "order": 5,
+       "type": "wcheck",
+       "label": "",
+       "title": "lessons-13-01-13-02-mid-module-check.html",
+       "honors_only": false,
+       "path": "s2/module-13/lessons-13-01-13-02-mid-module-check.html",
+       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-13/lessons-13-01-13-02-mid-module-check.html"
+      }
+     ]
+    },
+    {
+     "week": 2,
+     "items": [
+      {
+       "order": 6,
+       "type": "lesson",
+       "label": "13.03",
+       "title": "Absolute Value Functions and Their Graphs",
+       "honors_only": false,
+       "path": "s2/module-13/lesson-13-03-two-variable-absolute-value-functions-and-their-graphs.html",
+       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-13/lesson-13-03-two-variable-absolute-value-functions-and-their-graphs.html"
+      },
+      {
+       "order": 7,
+       "type": "wiris",
+       "label": "13.03",
+       "title": "lesson-13-03-independent-practice.html",
+       "honors_only": false,
+       "path": "s2/module-13/lesson-13-03-independent-practice.html",
+       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-13/lesson-13-03-independent-practice.html"
+      },
+      {
+       "order": 8,
+       "type": "lesson",
+       "label": "13.04",
+       "title": "Transforming Absolute Value Functions",
+       "honors_only": false,
+       "path": "s2/module-13/lesson-13-04-transforming-absolute-value-functions.html",
+       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-13/lesson-13-04-transforming-absolute-value-functions.html"
+      },
+      {
+       "order": 9,
+       "type": "wiris",
+       "label": "13.04",
+       "title": "lesson-13-04-independent-practice.html",
+       "honors_only": false,
+       "path": "s2/module-13/lesson-13-04-independent-practice.html",
+       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-13/lesson-13-04-independent-practice.html"
+      },
+      {
+       "order": 10,
+       "type": "lesson",
+       "label": "13.05",
+       "title": "Solving Problems with Absolute Value Functions",
+       "honors_only": false,
+       "path": "s2/module-13/lesson-13-05-solving-absolute-value-functions.html",
+       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-13/lesson-13-05-solving-absolute-value-functions.html"
+      },
+      {
+       "order": 11,
+       "type": "wiris",
+       "label": "13.05",
+       "title": "lesson-13-05-independent-practice.html",
+       "honors_only": false,
+       "path": "s2/module-13/lesson-13-05-independent-practice.html",
+       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-13/lesson-13-05-independent-practice.html"
+      },
+      {
+       "order": 12,
+       "type": "lesson",
+       "label": "13.06",
+       "title": "Piecewise Functions and Their Graphs",
+       "honors_only": true,
+       "path": "s2/module-13/lesson-13-06-piecewise-functions-and-their-graphs-honors-only.html",
+       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-13/lesson-13-06-piecewise-functions-and-their-graphs-honors-only.html"
+      },
+      {
+       "order": 13,
+       "type": "project",
+       "label": "M13",
+       "title": "Module 13 Project: Quality Control",
+       "honors_only": false,
+       "path": "s2/module-13/module-13-project-quality-control.html",
+       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-13/module-13-project-quality-control.html"
+      },
+      {
+       "order": 14,
+       "type": "review",
+       "label": "M13",
+       "title": "module-13-summative-review.html",
+       "honors_only": false,
+       "path": "s2/module-13/module-13-summative-review.html",
+       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-13/module-13-summative-review.html"
+      },
+      {
+       "order": 15,
+       "type": "assess",
+       "label": "M13",
+       "title": "module-13-summative-assessment.html",
+       "honors_only": false,
+       "path": "s2/module-13/module-13-summative-assessment.html",
+       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-13/module-13-summative-assessment.html"
+      }
+     ]
+    }
+   ],
+   "teacher_resource": "s2/teacher-resources/module-13-lesson-maps.html"
+  },
+  {
+   "module": 14,
+   "title": "Systems of Equations and Inequalities",
+   "weeks": [
+    {
+     "week": 1,
+     "items": [
+      {
+       "order": 1,
+       "type": "lesson",
+       "label": "14.01",
+       "title": "Graphing Systems of Linear or Quadratic Equations",
+       "honors_only": false,
+       "path": "s2/module-14/lesson-14-01-graphing-systems-of-linear-or-nonlinear-equations.html",
+       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-14/lesson-14-01-graphing-systems-of-linear-or-nonlinear-equations.html"
+      },
+      {
+       "order": 2,
+       "type": "wiris",
+       "label": "14.01",
+       "title": "lesson-14-01-independent-practice.html",
+       "honors_only": false,
+       "path": "s2/module-14/lesson-14-01-independent-practice.html",
+       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-14/lesson-14-01-independent-practice.html"
+      },
+      {
+       "order": 3,
+       "type": "lesson",
+       "label": "14.02",
+       "title": "Solving Linear and Quadratic Systems Algebraically",
+       "honors_only": false,
+       "path": "s2/module-14/lesson-14-02-solving-systems-of-linear-and-nonlinear-functions-algebraically.html",
+       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-14/lesson-14-02-solving-systems-of-linear-and-nonlinear-functions-algebraically.html"
+      },
+      {
+       "order": 4,
+       "type": "wiris",
+       "label": "14.02",
+       "title": "lesson-14-02-independent-practice.html",
+       "honors_only": false,
+       "path": "s2/module-14/lesson-14-02-independent-practice.html",
+       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-14/lesson-14-02-independent-practice.html"
+      },
+      {
+       "order": 5,
+       "type": "wcheck",
+       "label": "",
+       "title": "lessons-14-01-14-02-mid-module-check.html",
+       "honors_only": false,
+       "path": "s2/module-14/lessons-14-01-14-02-mid-module-check.html",
+       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-14/lessons-14-01-14-02-mid-module-check.html"
+      }
+     ]
+    },
+    {
+     "week": 2,
+     "items": [
+      {
+       "order": 6,
+       "type": "lesson",
+       "label": "14.03",
+       "title": "Graphing Systems of Mixed Functions",
+       "honors_only": false,
+       "path": "s2/module-14/lesson-14-03-graphing-systems-of-mixed-functions.html",
+       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-14/lesson-14-03-graphing-systems-of-mixed-functions.html"
+      },
+      {
+       "order": 7,
+       "type": "wiris",
+       "label": "14.03",
+       "title": "lesson-14-03-independent-practice.html",
+       "honors_only": false,
+       "path": "s2/module-14/lesson-14-03-independent-practice.html",
+       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-14/lesson-14-03-independent-practice.html"
+      },
+      {
+       "order": 8,
+       "type": "lesson",
+       "label": "14.04",
+       "title": "Solving Mixed Systems Algebraically",
+       "honors_only": false,
+       "path": "s2/module-14/lesson-14-04-solving-systems-of-mixed-functions-algebraically.html",
+       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-14/lesson-14-04-solving-systems-of-mixed-functions-algebraically.html"
+      },
+      {
+       "order": 9,
+       "type": "wiris",
+       "label": "14.04",
+       "title": "lesson-14-04-independent-practice.html",
+       "honors_only": false,
+       "path": "s2/module-14/lesson-14-04-independent-practice.html",
+       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-14/lesson-14-04-independent-practice.html"
+      },
+      {
+       "order": 10,
+       "type": "wcheck",
+       "label": "",
+       "title": "lessons-14-03-14-04-mid-module-check.html",
+       "honors_only": false,
+       "path": "s2/module-14/lessons-14-03-14-04-mid-module-check.html",
+       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-14/lessons-14-03-14-04-mid-module-check.html"
+      }
+     ]
+    },
+    {
+     "week": 3,
+     "items": [
+      {
+       "order": 11,
+       "type": "lesson",
+       "label": "14.05",
+       "title": "Systems of Inequalities and Constraints",
+       "honors_only": false,
+       "path": "s2/module-14/14-05-systems-of-inequalities-and-constraints.html",
+       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-14/14-05-systems-of-inequalities-and-constraints.html"
+      },
+      {
+       "order": 12,
+       "type": "wiris",
+       "label": "14.05",
+       "title": "lesson-14-05-independent-practice.html",
+       "honors_only": false,
+       "path": "s2/module-14/lesson-14-05-independent-practice.html",
+       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-14/lesson-14-05-independent-practice.html"
+      },
+      {
+       "order": 13,
+       "type": "project",
+       "label": "M14",
+       "title": "Module 14 Project: Festival Planner",
+       "honors_only": false,
+       "path": "s2/module-14/module-14-project-festival-planner.html",
+       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-14/module-14-project-festival-planner.html"
+      },
+      {
+       "order": 14,
+       "type": "review",
+       "label": "M14",
+       "title": "module-14-summative-review.html",
+       "honors_only": false,
+       "path": "s2/module-14/module-14-summative-review.html",
+       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-14/module-14-summative-review.html"
+      },
+      {
+       "order": 15,
+       "type": "assess",
+       "label": "M14",
+       "title": "module-14-summative-assessment.html",
+       "honors_only": false,
+       "path": "s2/module-14/module-14-summative-assessment.html",
+       "url": "https://optimaondemand.github.io/hs-algebra-2-honors-sparkle/s2/module-14/module-14-summative-assessment.html"
+      }
+     ]
+    }
+   ],
+   "teacher_resource": "s2/teacher-resources/module-14-lesson-maps.html"
   }
  ]
 }
